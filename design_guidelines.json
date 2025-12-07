@@ -1,0 +1,133 @@
+{
+  "project_identity": {
+    "name": "Sina Hesab",
+    "persona": "E1: The Anti-AI Designer",
+    "core_philosophy": "The Digital Bazaar: Organized Chaos meets Swiss Precision. High density, high contrast, culturally rooted but globally modern.",
+    "emotional_goal": "Control & Clarity. The user is a pilot, not a clerk."
+  },
+  "typography": {
+    "primary_font_persian": "Vazirmatn",
+    "primary_font_english": "Manrope",
+    "display_font": "Lalezar",
+    "font_loading_instruction": "Import Vazirmatn and Lalezar from Google Fonts. Use Vazirmatn for body/UI and Lalezar for large stats/headings.",
+    "scale": {
+      "h1": "text-4xl font-bold tracking-tight lg:text-5xl",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "body": "text-base leading-7",
+      "small": "text-sm font-medium leading-none"
+    }
+  },
+  "colors": {
+    "theme_mode": "system",
+    "palette_name": "Persian Cobalt",
+    "light_mode": {
+      "background": "#F8FAFC",
+      "foreground": "#0F172A",
+      "primary": "#1E3A8A",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#1E293B",
+      "accent": "#F59E0B",
+      "accent_foreground": "#FFFFFF",
+      "muted": "#F1F5F9",
+      "muted_foreground": "#64748B",
+      "border": "#E2E8F0"
+    },
+    "dark_mode": {
+      "background": "#020617",
+      "foreground": "#F8FAFC",
+      "primary": "#3B82F6",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#1E293B",
+      "secondary_foreground": "#F8FAFC",
+      "accent": "#FBBF24",
+      "accent_foreground": "#000000",
+      "muted": "#1E293B",
+      "muted_foreground": "#94A3B8",
+      "border": "#1E293B"
+    },
+    "chart_colors": [
+      "#3B82F6",
+      "#10B981",
+      "#F59E0B",
+      "#EF4444",
+      "#8B5CF6"
+    ]
+  },
+  "layout_strategy": {
+    "grid_system": "The Control Room Grid",
+    "container_padding": "p-4 md:p-6 lg:p-8",
+    "spacing_scale": "Generous. Use gap-6 or gap-8 for layout sections, gap-2 for dense data.",
+    "sidebar": {
+      "width": "w-64",
+      "behavior": "Fixed right (RTL), collapsible",
+      "style": "Glassmorphism with backdrop-blur-xl"
+    }
+  },
+  "rtl_guidelines": {
+    "critical_instruction": "The entire app MUST be wrapped in dir='rtl'.",
+    "tailwind_usage": "MUST use Logical Properties. DO NOT use left/right classes.",
+    "class_mapping": {
+      "ml-*": "ms-* (margin-start)",
+      "mr-*": "me-* (margin-end)",
+      "pl-*": "ps-* (padding-start)",
+      "pr-*": "pe-* (padding-end)",
+      "left-*": "start-*",
+      "right-*": "end-*",
+      "text-left": "text-start",
+      "text-right": "text-end",
+      "border-l": "border-s",
+      "border-r": "border-e"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "Neumorphic-Lite. Flat bg with subtle 1px border and shadow-sm. Hover: shadow-md and border-primary/50.",
+      "radius": "rounded-xl"
+    },
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "inputs": {
+      "style": "bg-background border-input focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-200"
+    },
+    "tables": {
+      "density": "Compact",
+      "header": "bg-muted/50 text-muted-foreground font-medium",
+      "row": "hover:bg-muted/50 transition-colors border-b border-border/50"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "Use backdrop-blur-md bg-background/80 for sticky headers and modals.",
+    "gradients": "NO full screen gradients. Use subtle mesh gradients in empty states only.",
+    "shadows": "shadow-sm for cards, shadow-xl for modals/dropdowns.",
+    "borders": "1px solid border-border. Use border-primary/20 for active states."
+  },
+  "assets": {
+    "images": {
+      "login_background": "https://images.unsplash.com/photo-1687463221023-02f259da7d77?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "dashboard_context": "https://images.unsplash.com/photo-1696087225391-eb97abf5ba20?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "logo_placeholder": "https://via.placeholder.com/150?text=Sina+Hesab"
+    },
+    "icons": "Lucide React (already installed). Use specific icons: LayoutDashboard, Calculator, Users, Package, Settings, FileText, LogOut."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run 'yarn add recharts' immediately. It is missing but required for charts.",
+    "2. SETUP: In 'index.html' or root layout, set <html dir='rtl' lang='fa'>.",
+    "3. FONTS: Add Google Fonts link for Vazirmatn and Lalezar in public/index.html.",
+    "4. THEME: Implement the Dark/Light toggle using 'next-themes' (already installed).",
+    "5. CALENDAR: Use 'react-day-picker' with 'jalali-moment' or similar adapter for Shamsi dates if possible, or custom logic. If too complex, mock the Shamsi dates for MVP.",
+    "6. MOCK DATA: Create a 'data/mock.js' file with realistic Persian names and Rial currency values.",
+    "7. TESTING: Add 'data-testid' to all inputs and buttons."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop': Do not use generic centered layouts.",
+    "Contrast: Ensure text is legible. Use APCA standards.",
+    "Motion: Add micro-interactions (hover, focus) to everything.",
+    "Spacing: Use 'gap-6' or 'p-6' minimum for main containers.",
+    "RTL: ALWAYS think in mirrors. The sidebar is on the RIGHT. The logo is on the RIGHT."
+  ]
+}
